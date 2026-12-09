@@ -13,7 +13,3 @@
 * **서버 개발자가 되자(server-developer-study):** 서버 개발자를 목표로 Java 기초부터 차근차근 쌓아가는 학습 아카이브
 * **금융 데이터 분석(finance-study):** Python과 VBA로 금융 데이터를 다루는 학습 아카이브
 * **x64 UEFI OS 개발(uefi-os-dev-project):** 운영체제 공부를 위해 실제로 OS를 만들어보는 프로젝트
-
-### 📫 Contact & Certifications
-* **Certifications:** 정보처리기능사, 리눅스마스터 2급, 네트워크 관리사 2급, 전자상거래관리사 2급
-* **Email:** producer82@naver.com
