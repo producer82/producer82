@@ -7,7 +7,7 @@
   * 주제 :「공개 방법론 기반 MSCI Korea 지수 편입·편출 예측과 리밸런싱 전략의 유효성」
   * 역할 : Python을 사용하여 공개 방법론 기반 MSCI Korea 지수 편입, 편출 예측 모델 개발
 
-### 📌 프로젝트
+### 📌 Repository
 * **서버 개발자가 되자(server-developer-study):** 서버 개발자를 목표로 Java 기초부터 차근차근 쌓아가는 학습 아카이브
 * **금융 및 경제 공부(finance-study):** Python과 VBA로 금융과 경제를 공부하는 학습 아카이브
 * **x64 UEFI OS 개발 프로젝트(uefi-os-dev-project):** 운영체제 공부를 위해 실제로 OS를 만들어보는 실습 프로젝트
